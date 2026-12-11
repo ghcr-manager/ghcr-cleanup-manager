@@ -85,7 +85,7 @@ jobs:
           tags: ${{ env.IMAGE_REF }}:${{ github.run_id }}-${{ matrix.arch }}-test
 
       - name: Remove temporary tag on image (optional)
-        uses: ghcr-manager/ghcr-untag-action@c78b11e6c1793c4d249d6c65a3e3a7b2f110dc20 # v1.0.10
+        uses: ghcr-manager/ghcr-untag-action@a96dae5e3a93a45645f35bf8a094909b0712f8a5 # v1.0.11
         with:
           token: ${{ github.token }}
           owner: ${{ github.repository_owner }}
