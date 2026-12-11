@@ -7,6 +7,18 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [Unreleased]
 
+## [v1.1.18] - 2026-12-11
+
+### Fixed
+
+- Updated the development dependencies `cross-spawn` to 7.1.2 and `minimatch` to 11.0.12 to address security
+  vulnerabilities.
+
+### Changed
+
+- Updated npm development dependencies (`@types/node`, `globals`, `prettier`, `typescript-eslint`).
+- Updated GitHub Actions and the visualizer's base Node.js Docker image.
+
 ## [v1.1.17] - 2026-11-23
 
 ### Fixed
