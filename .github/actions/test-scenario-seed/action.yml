@@ -62,7 +62,7 @@ runs:
 
     - name: Remove extra graph tags for 2multiarch2tags
       if: ${{ startsWith(inputs.seed_strategy, 'graph-2multiarch2tags-') }}
-      uses: ghcr-manager/ghcr-untag-action@c78b11e6c1793c4d249d6c65a3e3a7b2f110dc20 # v1.0.10
+      uses: ghcr-manager/ghcr-untag-action@a96dae5e3a93a45645f35bf8a094909b0712f8a5 # v1.0.11
       with:
         token: ${{ inputs.registry_password }}
         owner: ${{ env.OWNER }}
