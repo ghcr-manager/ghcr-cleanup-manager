@@ -26,7 +26,7 @@ jobs:
           persist-credentials: false
 
       - name: Ensure workflow actions use immutable refs
-        uses: joshjohanning/ensure-immutable-actions@a3c9e17c30b3d5d1a5eb39776c9789810615d738 # v2.7.4
+        uses: joshjohanning/ensure-immutable-actions@c062eeb457bec5aa10afee44cd353290684c33fd # v2.7.5
         with:
           include-first-party: "true"
           exclude-workflows: ".github/workflows/manual-run_scan.yml,test_scenario-executor.yml,test_scenario-executor-matrix.yml,test_scenario-graph-matrix.yml"
